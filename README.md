@@ -1,5 +1,5 @@
 <h1 align="center">Hello 👋, I'm Siddhant Wadhwani</h1>
-<h3 align="center">SDET Manager at Newfold Digital | LinkedIn 13K+ Followers & Top Programming Voice 👨‍💻 | Keynote Speaker 🎙️ | Tech Enthusiast 🌐 Certified in MCPS, MCSD, MCSA, MS, Veracode, ISTQB-CTFL | BrowserStack Champion & Mumbai Chapter Lead | Podcaster 🎧</h3>
+<h3 align="center">SDET Manager at Newfold Digital | LinkedIn 25K+ Followers & Top Programming Voice 👨‍💻 | International Speaker (120+ Talks) 🎙️ | Tech Enthusiast 🌐 Certified in MCPS, MCSD, MCSA, MS, Veracode, ISTQB-CTFL | BrowserStack Champion & Mumbai Chapter Lead | Podcaster 🎧</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=siddhantw&label=Profile%20views&color=0e75b6&style=flat" alt="siddhantw" /> </p>
 
